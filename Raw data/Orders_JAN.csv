@@ -1,0 +1,31 @@
+Order_ID,Order_Date,Customer_ID,Branch_ID,Order_Channel,Order_Status,Payment_Status,Discount_Code
+JAN0001,2026-01-26,C011,B004,Dine In,Completed,Unpaid,
+JAN0002,2026-01-13,C020,B001,Dine In,Completed,Refunded,
+JAN0003,2026-01-21,C005,B003,Take Away,Cancelled,Paid,
+JAN0004,2026-01-01,C008,B004,Dine In,Completed,Refunded,
+JAN0005,2026-01-18,C016,B003,Take Away,Pending,Paid,SAVE20
+JAN0006,2026-01-19,C016,B004,Take Away,Completed,Unpaid,
+JAN0007,2026-01-22,C015,B001,Delivery,Pending,Paid,
+JAN0008,2026-01-18,C015,B005,Take Away,Pending,Paid,
+JAN0009,2026-01-06,C008,B002,Dine In,Cancelled,Refunded,WELCOME10
+JAN0010,2026-01-08,C004,B002,Dine In,Pending,Unpaid,WELCOME10
+JAN0011,2026-01-08,C012,B001,Delivery,Completed,Paid,SAVE20
+JAN0012,2026-01-25,C009,B001,FoodPanda,Completed,Unpaid,WELCOME10
+JAN0013,2026-01-07,C015,B005,FoodPanda,Cancelled,Paid,
+JAN0014,2026-01-04,C002,B001,FoodPanda,Cancelled,Paid,SAVE20
+JAN0015,2026-01-18,C017,B001,Take Away,Cancelled,Refunded,
+JAN0016,2026-01-06,C005,B005,Delivery,Cancelled,Paid,WELCOME10
+JAN0017,2026-01-09,C001,B001,Dine In,Cancelled,Unpaid,SAVE20
+JAN0018,2026-01-04,C015,B003,Take Away,Cancelled,Refunded,
+JAN0019,2026-01-20,C020,B005,Delivery,Pending,Refunded,SAVE20
+JAN0020,2026-01-21,C011,B004,Delivery,Completed,Paid,
+JAN0021,2026-01-03,C015,B003,Dine In,Cancelled,Paid,WELCOME10
+JAN0022,2026-01-23,C013,B002,FoodPanda,Cancelled,Unpaid,SAVE20
+JAN0023,2026-01-22,C018,B003,Dine In,Pending,Refunded,
+JAN0024,2026-01-05,C015,B002,FoodPanda,Cancelled,Paid,SAVE20
+JAN0025,2026-01-28,C015,B001,Delivery,Completed,Paid,
+JAN0026,2026-01-27,C004,B005,Delivery,Cancelled,Paid,WELCOME10
+JAN0027,2026-01-03,C014,B003,Take Away,Pending,Refunded,
+JAN0028,2026-01-12,C017,B004,FoodPanda,Pending,Paid,WELCOME10
+JAN0029,2026-01-15,C008,B003,Take Away,Cancelled,Paid,
+JAN0030,2026-01-17,C007,B002,Delivery,Completed,Unpaid,
